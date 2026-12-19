@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Inno Setup instaler outputs
+Output/
+
+# Virtual environments
+.venv
+
+GenPathExplorer.spec
+
+/temporal_scripts
+/evaluations/judge_eval/work
